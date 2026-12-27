@@ -4,7 +4,9 @@ from .extractor import ExtractionError, WebInfoExtractor
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Extract title and links from a webpage")
+    parser = argparse.ArgumentParser(
+        description="Extract title and links from a webpage"
+    )
     parser.add_argument("url", nargs="?", help="Webpage URL")
     args = parser.parse_args()
 
@@ -26,4 +28,4 @@ def main() -> None:
         print(link)
 
 
-__all__ = ["main", "WebInfoExtractor"]
+__all__ = ["WebInfoExtractor", "main"]

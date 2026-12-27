@@ -19,7 +19,9 @@ def test_extract_title_and_links() -> None:
 
 
 def test_extract_without_title() -> None:
-    title, links = parse_html('<a href="https://example.com">Link</a>', "https://example.com")
+    title, links = parse_html(
+        '<a href="https://example.com">Link</a>', "https://example.com"
+    )
 
     assert title == ""
     assert links == ["https://example.com"]
